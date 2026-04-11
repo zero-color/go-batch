@@ -1,4 +1,4 @@
-// Copyright 2016 Google LLC, k-yomo.
+// Copyright 2016 Google LLC, ZERO COLOR, inc.
 // Use of this source code is governed by a BSD-style
 // license that can be found in the LICENSE file.
 
