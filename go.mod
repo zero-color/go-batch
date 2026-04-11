@@ -1,4 +1,4 @@
-module github.com/zero-colo/go-batch
+module github.com/zero-color/go-batch
 
 go 1.18
 
